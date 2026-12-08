@@ -1,27 +1,14 @@
 import type { Metadata } from "next";
-import { JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import Navigation from "@/Components/navigation";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
-  variable: "--font-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-mono",
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-});
-
 export const metadata: Metadata = {
   title: {
-    default: "Rheyan John Blanco | Software Engineer",
+    default: "Rheyan John Blanco | Full-Stack Software Engineer",
     template: "%s | Rheyan John Blanco",
   },
   description:
-    "Full-spectrum software engineer and technical owner — SaaS, ERP, recruitment platforms, cloud infrastructure, and AI-powered business systems.",
+    "Technical Engineering Lead and full-stack engineer — multi-tenant SaaS, ERP, recruitment platforms, cloud infrastructure, and AI-powered business workflows.",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },
@@ -39,9 +26,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark">
-      <body
-        className={`${spaceGrotesk.variable} ${jetbrainsMono.variable} font-sans antialiased`}
-      >
+      <body className="font-sans antialiased">
         <Navigation />
         {children}
       </body>

@@ -4,12 +4,13 @@ import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { PageHeader } from "@/Components/page-header";
 import { ProjectCover } from "@/Components/project-cover";
+import { Badge } from "@/components/ui/badge";
 import { workItems } from "@/data/projects";
 
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Selected work — Tikrr ERP, Click Match, Akruals, and production client systems.",
+    "Selected work — Tikrr ERP, Click Match, Akruals, Unioil raffle, and production client systems.",
 };
 
 export default function WorkPage() {
@@ -17,16 +18,16 @@ export default function WorkPage() {
   const supporting = workItems.filter((w) => w.category === "supporting");
 
   return (
-    <main className="min-h-screen bg-background bg-noise text-foreground">
+    <main className="min-h-screen bg-forge text-foreground">
       <div className="section-shell pt-28">
         <PageHeader
           eyebrow="Work"
           title="Selected systems"
-          description="Major platforms with deep case studies, plus supporting production systems across SaaS, recruitment, operations, and internal tools."
+          description="Major platforms with deep case studies, plus supporting production systems across SaaS, recruitment, retail, and internal tools."
         />
 
         <section className="mb-20">
-          <h2 className="mono-label mb-8">Major case studies</h2>
+          <h2 className="section-kicker mb-8">Major case studies</h2>
           <div className="space-y-0">
             {major.map((item) => (
               <Link
@@ -43,25 +44,29 @@ export default function WorkPage() {
                 />
                 <div className="flex items-start justify-between gap-4">
                   <div>
-                    <h3 className="text-2xl font-medium tracking-tight transition-colors group-hover:text-accent">
+                    <h3 className="font-display text-2xl font-medium tracking-tight transition-colors group-hover:text-primary">
                       {item.title}
                     </h3>
                     <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
-                      {item.description}
+                      {item.outcome ?? item.description}
                     </p>
                     <ul className="mt-4 flex flex-wrap gap-2">
                       {item.tech.map((t) => (
-                        <li
-                          key={t}
-                          className="rounded border border-border px-2 py-0.5 font-mono text-[10px] uppercase tracking-wider text-muted-foreground"
-                        >
-                          {t}
+                        <li key={t}>
+                          <Badge variant="outline">{t}</Badge>
+                        </li>
+                      ))}
+                    </ul>
+                    <ul className="mt-3 flex flex-wrap gap-2">
+                      {item.skillsGained.slice(0, 4).map((skill) => (
+                        <li key={skill}>
+                          <Badge variant="accent">{skill}</Badge>
                         </li>
                       ))}
                     </ul>
                   </div>
                   <ArrowUpRight
-                    className="mt-1 shrink-0 text-accent opacity-50 group-hover:opacity-100"
+                    className="mt-1 shrink-0 text-primary opacity-50 group-hover:opacity-100"
                     size={20}
                   />
                 </div>
@@ -71,7 +76,7 @@ export default function WorkPage() {
         </section>
 
         <section>
-          <h2 className="mono-label mb-8">Supporting systems</h2>
+          <h2 className="section-kicker mb-8">Supporting systems</h2>
           <ul className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
             {supporting.map((item) => (
               <li key={item.id}>
@@ -111,7 +116,7 @@ function WorkCard({
     <>
       <div className="flex items-center gap-2.5">
         {item.logo && (
-          <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded border border-border bg-card p-1.5">
+          <span className="flex h-7 w-7 shrink-0 items-center justify-center border border-border bg-card p-1.5">
             <Image
               src={item.logo}
               alt=""
@@ -121,12 +126,12 @@ function WorkCard({
             />
           </span>
         )}
-        <h3 className="font-medium transition-colors group-hover:text-accent">
+        <h3 className="font-display font-medium transition-colors group-hover:text-primary">
           {item.title}
         </h3>
       </div>
       <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
-        {item.description}
+        {item.outcome ?? item.description}
       </p>
     </>
   );

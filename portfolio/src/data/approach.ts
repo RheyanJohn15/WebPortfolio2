@@ -14,27 +14,32 @@ export const ownershipPipeline = [
   "Continuous Improvement",
 ];
 
-export const approachPrinciples = [
-  "Clean and maintainable code",
-  "Practical architecture",
-  "Strong API design",
-  "Reliable infrastructure",
-  "Good user experience",
-  "Security",
-  "Scalability",
-  "Automation",
-  "Observability and operational reliability",
-  "Business-domain understanding",
-  "Appropriate use of AI",
-  "Cost awareness",
-  "Developer experience",
-  "Continuous improvement",
+/** Slim principles for Home HowIWork */
+export const howIWorkPrinciples: { title: string; body: string }[] = [
+  {
+    title: "Own the whole system",
+    body: "I think past the ticket — APIs, data, deploy, failure modes, and who maintains it next.",
+  },
+  {
+    title: "Start from the business workflow",
+    body: "SaaS and ERP only work when the domain model matches how the business actually operates.",
+  },
+  {
+    title: "Prefer practical architecture",
+    body: "Choose complexity only when the requirement earns it. Ship maintainable systems that survive production.",
+  },
+  {
+    title: "Keep learning through delivery",
+    body: "New stacks, AI workflows, and cloud constraints are part of shipping — not separate from it.",
+  },
 ];
+
+export const approachPrinciples = howIWorkPrinciples.map((p) => p.title);
 
 export const approachIntro = [
   "I’m not just interested in writing code. I enjoy understanding how the entire system works and why it needs to work that way.",
-  "I prefer solutions that are practical and maintainable over solutions that are unnecessarily complex—while remaining comfortable with justified complexity when business requirements demand it.",
-  "Choosing a framework, database, deployment strategy, architecture, or third-party service isn’t just a coding decision—it affects cost, performance, maintainability, reliability, developer productivity, security, and ultimately the business.",
+  "I prefer solutions that are practical and maintainable over solutions that are unnecessarily complex — while remaining comfortable with justified complexity when business requirements demand it.",
+  "Choosing a framework, database, deployment strategy, architecture, or third-party service isn’t just a coding decision — it affects cost, performance, maintainability, reliability, developer productivity, security, and ultimately the business.",
 ];
 
 export const mindsetQuestions = [
@@ -51,16 +56,14 @@ export const mindsetQuestions = [
   "Is there a better architectural approach?",
   "What will this cost as usage increases?",
   "Is this secure?",
-  "What happens to the data when it is no longer needed?",
   "Can the system recover from failure?",
-  "Can the architecture remain understandable as the product grows?",
 ];
 
 export const mindsetIntro =
-  "My strongest characteristic as an engineer is ownership. When I work on a system, I naturally think beyond the immediate task—which is why I’m comfortable operating across frontend, backend, infrastructure, DevOps, databases, integrations, security, analytics, and AI rather than specializing exclusively in one layer.";
+  "My strongest characteristic as an engineer is ownership. When I work on a system, I naturally think beyond the immediate task — which is why I’m comfortable operating across frontend, backend, infrastructure, DevOps, databases, integrations, security, and AI rather than specializing exclusively in one layer.";
 
 export const businessThinkingIntro =
-  "One of the things that distinguishes my approach is that I don’t want to understand only the technical requirement—I want to understand why the business needs the feature. This mindset is especially useful on SaaS, ERP, CRM, and recruitment platforms where technical architecture is tightly connected to the underlying business process.";
+  "I don’t want to understand only the technical requirement — I want to understand why the business needs the feature. This mindset is especially useful on SaaS, ERP, CRM, and recruitment platforms where technical architecture is tightly connected to the underlying business process.";
 
 export const businessThinkingQuestions = [
   "Who is using it?",
@@ -73,7 +76,6 @@ export const businessThinkingQuestions = [
   "What should be automated?",
   "What should remain under human control?",
   "How much will it cost to operate?",
-  "How will it affect other parts of the system?",
 ];
 
 export const releasePractices = [
@@ -84,10 +86,7 @@ export const releasePractices = [
   "Production hotfix branches",
   "Selective release strategies",
   "API versioning and documentation",
-  "Technical specifications",
-  "Environment-specific configuration",
   "GitHub Actions",
-  "Release versioning as communication",
 ];
 
 export const testingPractices = [
@@ -97,7 +96,6 @@ export const testingPractices = [
   "UI testing",
   "End-to-end testing",
   "Playwright",
-  "Cypress",
   "Automated CI testing",
 ];
 
@@ -115,7 +113,7 @@ export const hostingDecisionCriteria = [
 ];
 
 export const principleQuote =
-  "The system isn’t finished when the code compiles—it has to survive production.";
+  "The system isn’t finished when the code compiles — it has to survive production.";
 
 export const identityCloser =
   "My goal is to build systems that are not only technically functional, but also reliable, secure, maintainable, scalable, cost-conscious, and genuinely useful to the business.";

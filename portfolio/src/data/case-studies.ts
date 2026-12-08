@@ -31,7 +31,7 @@ export const caseStudies: CaseStudy[] = [
     company: "Tikrr LLC",
     logo: "/logos/tikrr.png",
     outcome:
-      "A multi-tenant SaaS ERP and AI platform purpose-built for painting contractor workflows—from estimating and CRM through production, media, and analytics.",
+      "Multi-tenant SaaS ERP and AI platform for painting businesses — architecture led from the ground up, including voice-to-quote workflows used by 5 companies in year one.",
     summary: [
       "Tikrr combines multiple business domains into a single platform for painting businesses, with company-based multi-tenancy so each company has its own users, data, roles, permissions, and workflows.",
       "Work spans architecture and implementation—not only features—covering system architecture, API design, deployment strategy, database infrastructure, CI/CD, production troubleshooting, cloud migration, integrations, AI architecture, and release management.",
@@ -115,7 +115,7 @@ export const caseStudies: CaseStudy[] = [
     company: "Click Global Talent",
     logo: "/logos/clickglobaltalent.png",
     outcome:
-      "A recruitment and talent platform connecting companies with candidates—multiple portals sharing a backend while reflecting real recruitment workflows.",
+      "Click Match recruitment platform with AI resume scoring, automated interview invitations, and contract drafts — live with active clients, talents, and applicants across multiple portals.",
     summary: [
       "The platform involves multiple applications and portals serving different users and responsibilities, designed around real recruitment workflows rather than a generic job board.",
       "An important architectural decision is separating portal experiences while maintaining a shared backend/API architecture, with separate domains for public recruitment, applicants, clients, and administrators/recruiters.",
@@ -200,7 +200,7 @@ export const caseStudies: CaseStudy[] = [
     company: "Akruals",
     logo: "/logos/akruals.png",
     outcome:
-      "A cloud accounting platform for small businesses—bookkeeping, invoicing, CRM, and tax-ready financial workflows—with secure authentication and subscription billing.",
+      "Cloud accounting SaaS for small businesses — owned Next.js frontend and CRM, with authentication and subscription billing on ASP.NET Core.",
     summary: [
       "Akruals is cloud-based accounting software for solopreneurs, freelancers, startups, contractors, and professional service providers across markets including the U.S. and Australia.",
       "Work centered on frontend ownership and backend contribution across the CRM module, authentication, and subscription billing—shaping how users manage customers, access the product, and stay on paid plans.",

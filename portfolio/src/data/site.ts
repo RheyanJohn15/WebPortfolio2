@@ -1,19 +1,23 @@
 export const site = {
   name: "Rheyan John Blanco",
-  title: "Software Engineer",
-  tagline: "Full-spectrum software engineer & technical owner",
+  title: "Technical Engineering Lead · VP of Global Technology",
+  tagline: "Full-stack software engineer & technical owner",
+  roleLine:
+    "Technical Engineering Lead at Tikrr · VP of Global Technology at Click Global Talent · Full-stack engineer across SaaS, ERP, and AI workflows",
   location: "Bacolod City, Philippines",
   yearsExperience: "2+",
   heroSupport:
-    "2+ years building and operating production systems end-to-end — architecture, full-stack delivery, cloud infrastructure, security, and AI-powered business workflows.",
+    "I design and ship production systems end-to-end — architecture, full-stack delivery, cloud infrastructure, and AI-powered business workflows — and keep leveling up with every engagement.",
   summary:
-    "Software Engineer and Full-Stack Developer with experience building scalable SaaS and enterprise applications using Laravel, Next.js, React, Vue.js, PostgreSQL, and cloud technologies. Skilled in software development, system architecture, DevOps, CI/CD, Linux, and cloud infrastructure, with a strong focus on delivering reliable, maintainable, and production-ready solutions.",
+    "Full-stack engineer with 2+ years building and shipping multi-tenant SaaS and ERP platforms end to end, from database design and APIs to CI/CD and cloud infrastructure. Became Technical Engineering Lead at Tikrr after designing most of the platform architecture from the ground up. Delivered Unioil’s nationwide QR raffle across 250+ retail stores. Effective as a hands-on individual contributor or a technical lead across Laravel, Next.js/React, and ASP.NET Core.",
   about: [
-    "I work across the entire software development lifecycle—from understanding business requirements and designing system architecture, to building frontend applications, developing backend APIs, managing databases, integrating third-party services, establishing CI/CD pipelines, deploying systems, securing infrastructure, troubleshooting production issues, and continuously improving the product.",
-    "My strength is not being limited to one layer of the stack. I’m comfortable taking ownership of a complete system and making decisions across frontend architecture, backend architecture, databases, infrastructure, deployment, integrations, security, performance, user experience, analytics, and operational reliability.",
-    "I particularly enjoy solving problems where software engineering and business requirements intersect: taking a complex business workflow, turning it into a practical system architecture, and then actually building and operating that system in production.",
-    "I also have a strong interest in AI-assisted software development and agentic systems, particularly when AI can be integrated into real business workflows instead of being treated simply as a chatbot.",
+    "I work across the entire software development lifecycle — requirements, architecture, frontend, backend APIs, databases, integrations, CI/CD, deployment, security, and production operations.",
+    "My strength is ownership of complete systems: decisions across frontend, backend, infrastructure, and the business workflow the product serves.",
+    "I especially enjoy problems where engineering and business process meet — turning complex workflows into practical architectures, then building and operating them in production.",
+    "I keep learning in public through delivery: AI-assisted workflows, multi-tenant SaaS, cloud ops, and whatever the next product demands.",
   ],
+  levelingUp:
+    "Every project expands what I can own next — new domains, stacks, and operational constraints. I treat learning as part of shipping, not a side hobby.",
   resumePath: "/ResumeRheyanJohnBlanco.pdf",
   contact: {
     email: "rheyanjohnblancogwapo@gmail.com",
@@ -36,6 +40,7 @@ export type ExperienceItem = {
   logo?: string;
   dates: string;
   bullets: string[];
+  currentFocus?: boolean;
 };
 
 export const experience: ExperienceItem[] = [
@@ -45,10 +50,11 @@ export const experience: ExperienceItem[] = [
     company: "Tikrr LLC",
     logo: "/logos/tikrr.png",
     dates: "Jun 2026 – Present",
+    currentFocus: true,
     bullets: [
-      "Promoted from Founding Engineer to Technical Engineering Lead, leading technical architecture, engineering strategy, and product development for Tikrr, a vertical SaaS ERP and AI platform for painting businesses.",
-      "Architected and developed core ERP and AI capabilities using Laravel, PostgreSQL, Next.js, and OpenAI APIs, including CRM, estimating, operations, and AI-powered automation.",
-      "Led cloud infrastructure, CI/CD, and engineering standards across Google Cloud and Firebase, driving platform scalability, reliability, and beta-launch readiness.",
+      "Lead architecture, engineering strategy, and delivery for a vertical SaaS ERP and AI platform for painting businesses; guide 3 developers and a UI designer.",
+      "Built core ERP and AI features (CRM, estimating, quoting, operations) with Laravel, PostgreSQL, Next.js, and OpenAI — including voice-to-quote workflows used by 5 companies in year one.",
+      "Own DevOps: Docker, GitHub Actions CI/CD, Google Cloud, Firebase; led migration to secure multi-tenant backend with tenant isolation, REST APIs, and JWT auth.",
     ],
   },
   {
@@ -57,10 +63,11 @@ export const experience: ExperienceItem[] = [
     company: "Click Global Talent",
     logo: "/logos/clickglobaltalent.png",
     dates: "Jan 2026 – Present",
+    currentFocus: true,
     bullets: [
-      "Led global technology operations, overseeing IT infrastructure, technical support, software development, and digital platforms supporting recruitment operations.",
-      "Architected and developed the Click Match recruitment platform, enabling job seekers to manage applications and clients to create and manage job postings, alongside internal recruitment tools and workflows.",
-      "Managed cloud infrastructure, integrations, deployments, and company systems, partnering with leadership to implement scalable technology solutions and improve operational efficiency.",
+      "Lead technology covering infrastructure, support, software development, cloud, and deployments.",
+      "Designed and built Click Match — recruitment platform with AI resume scoring, interview automation, and contract drafts; live with active clients, talents, and applicants.",
+      "Partner with leadership on scalable technology solutions and operational efficiency.",
     ],
   },
   {
@@ -69,10 +76,11 @@ export const experience: ExperienceItem[] = [
     company: "Akruals",
     logo: "/logos/akruals.png",
     dates: "Jun 2024 – Present",
+    currentFocus: true,
     bullets: [
-      "Owned frontend development and contributed to backend engineering for Akruals using Next.js, ASP.NET Core 10, and MySQL, with primary ownership of the CRM module.",
-      "Designed and implemented authentication and subscription billing flows, ensuring secure and reliable user and subscription management.",
-      "Contributed to technical decision-making and application architecture, helping shape scalable solutions across the platform.",
+      "Own the Next.js front end and CRM module; contribute to ASP.NET Core 10 and MySQL backend engineering.",
+      "Built authentication and subscription billing flows.",
+      "Contribute to architecture decisions across the platform.",
     ],
   },
   {
@@ -82,9 +90,9 @@ export const experience: ExperienceItem[] = [
     logo: "/logos/tikrr.png",
     dates: "Nov 2025 – Jun 2026",
     bullets: [
-      "Architected and executed Tikrr’s migration from a client-side architecture to a secure, scalable multi-tenant ERP platform, leading backend architecture with Laravel and PostgreSQL while developing the Next.js frontend and APIs.",
-      "Designed modular multi-tenant architecture, tenant data isolation, RESTful APIs, and JWT authentication to securely support core ERP business operations.",
-      "Established Docker-based environments and GitHub Actions CI/CD across Google Cloud VMs, maintaining end-to-end ownership of development, deployment, infrastructure, and third-party integrations.",
+      "Migrated Tikrr from a client-side app to a secure multi-tenant ERP on Laravel, PostgreSQL, and Next.js.",
+      "Designed tenant isolation, REST APIs, and JWT authentication for core ERP operations.",
+      "Established Docker environments and GitHub Actions CI/CD on Google Cloud VMs.",
     ],
   },
   {
@@ -94,9 +102,8 @@ export const experience: ExperienceItem[] = [
     logo: "/logos/coresupporthub.png",
     dates: "May 2025 – Present",
     bullets: [
-      "Provide software engineering and technical consulting across client projects, owning full-stack development, architecture, and technical implementation.",
-      "Design and implement scalable, production-ready solutions, while advising on system architecture, technology selection, and development practices.",
-      "Support and optimize existing applications through feature development, troubleshooting, maintenance, and performance improvements.",
+      "Primary developer and technical lead across SaaS, ERP, and automation client projects.",
+      "Advise clients on architecture and technology selection; optimize existing applications.",
     ],
   },
   {
@@ -106,9 +113,8 @@ export const experience: ExperienceItem[] = [
     logo: "/logos/tikrr.png",
     dates: "May 2025 – Nov 2025",
     bullets: [
-      "Developed and maintained Tikrr’s SaaS ERP frontend using Next.js and Firebase, delivering responsive, scalable, and user-focused web applications.",
-      "Built core platform modules including the Estimator and Quote Management systems from the ground up, translating UI/UX designs into interactive and accessible interfaces.",
-      "Designed reusable UI components and contributed to frontend architecture and technical decisions, improving maintainability, consistency, and development velocity.",
+      "Built Estimator and Quote Management modules from scratch on Next.js and Firebase.",
+      "Designed reusable UI components and contributed to frontend architecture.",
     ],
   },
   {
@@ -118,21 +124,8 @@ export const experience: ExperienceItem[] = [
     logo: "/logos/coresupporthub.png",
     dates: "Jun 2024 – May 2025",
     bullets: [
-      "Served as a primary developer and technical lead, owning architecture and implementation across multiple SaaS, ERP, automation, and client software projects.",
-      "Architected and developed major platforms including a multi-tenant SaaS system, coworking management platform, and Unioil’s nationwide QR raffle system supporting 250+ retail stores and ~100,000 entries.",
-      "Delivered full-stack solutions across React/Next.js, backend services, SQL, authentication, subscriptions, and integrations, while mentoring developers.",
-    ],
-  },
-  {
-    id: "csh-intern",
-    role: "Software Engineer Intern",
-    company: "Core Support Hub",
-    logo: "/logos/coresupporthub.png",
-    dates: "Jun 2024 – May 2025",
-    bullets: [
-      "Supported the development and maintenance of web applications and internal business systems, gaining hands-on experience in full-stack development.",
-      "Contributed to the Core Support Hub website and Orange Shire Customer Management System, implementing features for customer management, check-in/out, automated payments, and record management.",
-      "Assisted with database integration, troubleshooting, and application support.",
+      "Led architecture and implementation across 9 SaaS, ERP, and automation projects; mentored 3 developers.",
+      "Built Unioil’s nationwide QR raffle system serving 250+ retail stores and ~100,000 entries, plus multi-tenant SaaS and Orange Shire coworking management.",
     ],
   },
 ];
@@ -210,13 +203,57 @@ export const skillGroups: SkillGroup[] = [
   },
 ];
 
+/** Skills framed as capabilities gained through delivery */
+export const skillsFromWork: { title: string; items: string[]; from: string }[] = [
+  {
+    title: "SaaS & ERP architecture",
+    items: [
+      "Multi-tenant isolation",
+      "CRM & estimating domains",
+      "Role-based access",
+      "Modular platform design",
+    ],
+    from: "Tikrr, Akruals, Core Support Hub",
+  },
+  {
+    title: "AI-powered workflows",
+    items: [
+      "OpenAI API integration",
+      "Voice-to-quote pipelines",
+      "Resume–job scoring",
+      "Business automation",
+    ],
+    from: "Tikrr, Click Match",
+  },
+  {
+    title: "Cloud & DevOps",
+    items: [
+      "Google Cloud & Docker",
+      "GitHub Actions CI/CD",
+      "Firebase & Vercel",
+      "Production operations",
+    ],
+    from: "Tikrr, Click, consulting work",
+  },
+  {
+    title: "Full-stack delivery",
+    items: [
+      "Laravel & PostgreSQL",
+      "Next.js / React",
+      "ASP.NET Core & MySQL",
+      "REST APIs & JWT auth",
+    ],
+    from: "all major platforms",
+  },
+];
+
 export const expertiseTeasers = [
   { id: "fullstack", title: "Full Stack Development", blurb: "Next.js, React, Laravel, APIs, multi-tenant SaaS" },
   { id: "backend", title: "Backend & Databases", blurb: "Laravel, PostgreSQL, queues, domain-driven APIs" },
   { id: "cloud", title: "Cloud & DevOps", blurb: "GCP, Docker, CI/CD, Vercel, production ops" },
   { id: "saas", title: "SaaS & ERP Architecture", blurb: "Multi-tenancy, CRM, estimating, operations" },
-  { id: "ai", title: "AI & Agentic Systems", blurb: "RAG, pgvector, agents, OpenAI, Cursor" },
-  { id: "security", title: "Security & Compliance", blurb: "ISO 27001, SOC 2, zero-trust, RBAC" },
-  { id: "integrations", title: "Integrations", blurb: "Stripe, OAuth, webhooks, CRM & comms APIs" },
-  { id: "production", title: "Production Engineering", blurb: "Nginx, queues, monitoring, real incident work" },
+  { id: "ai", title: "AI & Agentic Systems", blurb: "OpenAI workflows, automation, business agents" },
+  { id: "security", title: "Security & Compliance", blurb: "Auth, RBAC, tenant isolation, secure ops" },
+  { id: "integrations", title: "Integrations", blurb: "Billing, OAuth, webhooks, CRM & comms APIs" },
+  { id: "production", title: "Production Engineering", blurb: "CI/CD, monitoring, real incident work" },
 ];

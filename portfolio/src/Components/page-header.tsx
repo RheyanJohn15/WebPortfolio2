@@ -16,8 +16,8 @@ export function PageHeader({
 }: PageHeaderProps) {
   return (
     <header className={cn("mb-12 md:mb-16", className)}>
-      <p className="mono-label mb-3">{eyebrow}</p>
-      <h1 className="max-w-3xl text-4xl font-semibold tracking-tight md:text-5xl">
+      <p className="section-kicker mb-4">{eyebrow}</p>
+      <h1 className="display-title max-w-3xl text-4xl md:text-5xl lg:text-6xl">
         {title}
       </h1>
       {description && (
@@ -48,7 +48,7 @@ export function SectionHeading({
     <div className="mb-10 flex flex-col gap-4 md:mb-14 md:flex-row md:items-end md:justify-between">
       <div>
         {eyebrow && <p className="mono-label mb-3">{eyebrow}</p>}
-        <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">
+        <h2 className="font-display text-3xl font-semibold tracking-tight md:text-4xl">
           {title}
         </h2>
         {description && (

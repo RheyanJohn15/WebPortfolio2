@@ -14,7 +14,7 @@ export default function AkrualsPage() {
   if (!study) notFound();
 
   return (
-    <main className="min-h-screen bg-background bg-noise text-foreground">
+    <main className="min-h-screen bg-forge text-foreground">
       <div className="section-shell pt-28">
         <CaseStudyView study={study} />
       </div>
