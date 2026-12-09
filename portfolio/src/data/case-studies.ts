@@ -25,6 +25,140 @@ export type CaseStudy = {
 
 export const caseStudies: CaseStudy[] = [
   {
+    id: "klockwork",
+    slug: "klockwork",
+    title: "Klockwork",
+    company: "Klockwork",
+    logo: "/logos/klockwork.png",
+    outcome:
+      "In progress — Philippine-first time tracking and invoicing SaaS with Solo and organization workspaces, moving work from timer to a verified paid invoice.",
+    summary: [
+      "Klockwork shortens the path from finished work to payment: track hours against clients and projects, turn time into invoices with payment links, and keep outstanding / pending / paid status clear.",
+      "One account covers Solo talent workflows and organization workspaces (Client → Studio / Agency), with a public API for time, placements, invoices, and payouts. This case study will deepen as the product ships.",
+    ],
+    architecture: [
+      "Turborepo monorepo with separate Next.js apps for frontend, API backend, and marketing website",
+      "Clerk authentication with Solo (no org) and organization workspace switching",
+      "Supabase / Postgres for application data",
+      "Public API for agency, solo, company, and partner integrations",
+    ],
+    modules: [
+      {
+        name: "Solo workspace",
+        description:
+          "Individual time tracking, invoicing, and payment confirmation without creating an organization.",
+      },
+      {
+        name: "Organization (Studio / Agency)",
+        description:
+          "Shared talents, team invoices, and org-scoped operations with multi-org membership.",
+      },
+      {
+        name: "Timer → invoice → paid",
+        description:
+          "End-to-end path from tracked hours to invoice to ledger status when payment clears.",
+      },
+      {
+        name: "Public API",
+        description:
+          "Keyed API for recording time, bill rates, invoices, and payouts across account types.",
+      },
+    ],
+    workflows: [
+      "Start / stop timer against client and project",
+      "Generate invoice from tracked time",
+      "Confirm payment and update ledger status",
+      "Switch between Solo and organization workspaces",
+    ],
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Clerk",
+      "Supabase",
+      "Turborepo",
+      "PostgreSQL",
+    ],
+    ownership: [
+      "Product design and full-stack ownership",
+      "Multi-workspace SaaS architecture",
+      "Public API design",
+      "Monorepo app split (frontend, backend, website)",
+    ],
+    extras: [
+      "Actively in development — live app available while modules and billing continue to evolve.",
+    ],
+    relatedRoles: ["Founder / Product Builder — Klockwork"],
+    href: "/work/klockwork",
+    externalUrl: "https://app.klockwork.org/",
+  },
+  {
+    id: "goose-os",
+    slug: "goose-os",
+    title: "Goose OS",
+    company: "Goose OS",
+    logo: "/logos/goose-os.png",
+    outcome:
+      "In progress — contractor operating system (Nest) spanning day ops, pipeline, numbers, team, and meeting rhythm on React + tRPC with Google Cloud.",
+    summary: [
+      "Goose OS is a contractor operating system that brings day queues, revenue pipeline, financial views, team scorecards, and operating cadence into one Nest workspace.",
+      "Built as a full-stack React + tRPC product with Drizzle and Google Cloud services. This case study stays thin while the product is still expanding across modules.",
+    ],
+    architecture: [
+      "React client with Vite, Express + tRPC API layer",
+      "Drizzle ORM against Cloud SQL / Postgres",
+      "Google Cloud services (Cloud Run, Storage, Tasks)",
+      "Multi-module domain surface under a shared Nest workspace",
+    ],
+    modules: [
+      {
+        name: "Nest / day ops",
+        description:
+          "Shared daily queue for tasks, priorities, and calendar handoffs that keep work moving.",
+      },
+      {
+        name: "Pipeline & revenue",
+        description:
+          "Lead intelligence, deal progression, quotes, and job opportunities in one working view.",
+      },
+      {
+        name: "Numbers & ledger",
+        description:
+          "Receivables, payables, and financial tracking oriented around critical operating numbers.",
+      },
+      {
+        name: "Team & cadence",
+        description:
+          "Scorecards, check-ins, culture context, and meeting rhythm for running the room.",
+      },
+    ],
+    workflows: [
+      "Run the day from a shared task queue",
+      "Advance deals and quotes in the pipeline",
+      "Track financial and operating metrics",
+      "Run team scorecards and cadence meetings",
+    ],
+    tech: [
+      "React",
+      "tRPC",
+      "Drizzle",
+      "Google Cloud",
+      "Vite",
+      "TypeScript",
+    ],
+    ownership: [
+      "Product and domain modeling ownership",
+      "Full-stack delivery across Nest modules",
+      "tRPC API and data-layer design",
+      "GCP deployment and operations",
+    ],
+    extras: [
+      "Actively in development — Nest is live while module depth and polish continue.",
+    ],
+    relatedRoles: ["Product Builder — Goose OS"],
+    href: "/work/goose-os",
+    externalUrl: "https://app.thegooseos.com/nest",
+  },
+  {
     id: "tikrr",
     slug: "tikrr",
     title: "Tikrr ERP",
@@ -115,7 +249,7 @@ export const caseStudies: CaseStudy[] = [
     company: "Click Global Talent",
     logo: "/logos/clickglobaltalent.png",
     outcome:
-      "Click Match recruitment platform with AI resume scoring, automated interview invitations, and contract drafts — live with active clients, talents, and applicants across multiple portals.",
+      "Click Match recruitment platform with AI resume scoring, automated interview invitations, and contract drafts — live with 13 active clients, 13 active talents, 27 registered clients, and 102 applicants across multiple portals.",
     summary: [
       "The platform involves multiple applications and portals serving different users and responsibilities, designed around real recruitment workflows rather than a generic job board.",
       "An important architectural decision is separating portal experiences while maintaining a shared backend/API architecture, with separate domains for public recruitment, applicants, clients, and administrators/recruiters.",

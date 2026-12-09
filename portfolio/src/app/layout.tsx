@@ -4,11 +4,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "Rheyan John Blanco | Full-Stack Software Engineer",
+    default: "Rheyan John Blanco | Software Engineer · Product Engineer",
     template: "%s | Rheyan John Blanco",
   },
   description:
-    "Technical Engineering Lead and full-stack engineer — multi-tenant SaaS, ERP, recruitment platforms, cloud infrastructure, and AI-powered business workflows.",
+    "Software / Product Engineer — full-stack, DevOps, and AI. Building Klockwork and Goose OS; leading engineering across SaaS, ERP, and recruitment platforms.",
   icons: {
     icon: [
       { url: "/favicon.svg", type: "image/svg+xml" },

@@ -1,23 +1,23 @@
 export const site = {
   name: "Rheyan John Blanco",
-  title: "Technical Engineering Lead · VP of Global Technology",
-  tagline: "Full-stack software engineer & technical owner",
+  title: "Software Engineer · Product Engineer",
+  tagline: "Full-stack, DevOps, and AI — building complete products",
   roleLine:
-    "Technical Engineering Lead at Tikrr · VP of Global Technology at Click Global Talent · Full-stack engineer across SaaS, ERP, and AI workflows",
+    "Software Engineer / Product Engineer — full-stack, DevOps, and AI. Building Klockwork and Goose OS while leading engineering at Tikrr and Click Global Talent.",
   location: "Bacolod City, Philippines",
   yearsExperience: "2+",
   heroSupport:
-    "I design and ship production systems end-to-end — architecture, full-stack delivery, cloud infrastructure, and AI-powered business workflows — and keep leveling up with every engagement.",
+    "I take products from concept to production — architecture, full-stack delivery, cloud infrastructure, and AI-powered workflows — with ownership beyond the ticket.",
   summary:
-    "Full-stack engineer with 2+ years building and shipping multi-tenant SaaS and ERP platforms end to end, from database design and APIs to CI/CD and cloud infrastructure. Became Technical Engineering Lead at Tikrr after designing most of the platform architecture from the ground up. Delivered Unioil’s nationwide QR raffle across 250+ retail stores. Effective as a hands-on individual contributor or a technical lead across Laravel, Next.js/React, and ASP.NET Core.",
+    "I'm a Full-Stack Software Engineer focused on building practical, scalable, and business-oriented software solutions. My experience spans frontend and backend development, system architecture, API engineering, database management, cloud infrastructure, and DevOps. I enjoy working across the entire software development lifecycle — and I'm currently building Klockwork and Goose OS as product owner while leading engineering at Tikrr and Click.",
   about: [
-    "I work across the entire software development lifecycle — requirements, architecture, frontend, backend APIs, databases, integrations, CI/CD, deployment, security, and production operations.",
-    "My strength is ownership of complete systems: decisions across frontend, backend, infrastructure, and the business workflow the product serves.",
-    "I especially enjoy problems where engineering and business process meet — turning complex workflows into practical architectures, then building and operating them in production.",
-    "I keep learning in public through delivery: AI-assisted workflows, multi-tenant SaaS, cloud ops, and whatever the next product demands.",
+    "Beyond writing code, I'm interested in understanding how systems work, solving complex technical challenges, and exploring emerging technologies — particularly artificial intelligence and automation.",
+    "I value continuous learning, technical ownership, and building solutions that create meaningful impact — from multi-tenant SaaS and ERP platforms to recruitment tools and contractor operating systems.",
+    "My experience includes taking ideas from concept to functional applications, making engineering decisions that support real business needs, and guiding technical direction across teams.",
+    "I keep leveling up through delivery: new stacks, AI-assisted workflows, cloud ops, and whatever the next product demands.",
   ],
   levelingUp:
-    "Every project expands what I can own next — new domains, stacks, and operational constraints. I treat learning as part of shipping, not a side hobby.",
+    "Beyond coding, I'm curious about AI research, computer science fundamentals, and emerging technologies. Every project expands what I can own next — I treat learning as part of shipping, not a side hobby.",
   resumePath: "/ResumeRheyanJohnBlanco.pdf",
   contact: {
     email: "rheyanjohnblancogwapo@gmail.com",
@@ -45,6 +45,30 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
+    id: "klockwork",
+    role: "Founder / Full-Stack Engineer",
+    company: "Klockwork",
+    logo: "/logos/klockwork.png",
+    dates: "2025 – Present",
+    currentFocus: true,
+    bullets: [
+      "Building multi-workspace SaaS (Solo + Studio/Agency) that moves work from timer to paid invoice, with a public API for time, placements, invoices, and payouts.",
+      "Own product and engineering on a Turborepo of Next.js apps (frontend, API backend, marketing site) with Clerk auth and Supabase/Postgres.",
+    ],
+  },
+  {
+    id: "goose-os",
+    role: "Product Builder / Full-Stack Engineer",
+    company: "Goose OS",
+    logo: "/logos/goose-os.png",
+    dates: "2025 – Present",
+    currentFocus: true,
+    bullets: [
+      "Building Nest — a multi-module contractor OS covering day ops, pipeline, numbers, team, and meeting rhythm.",
+      "Full-stack delivery on React + tRPC + Drizzle with Google Cloud services (Cloud Run, Storage, Tasks).",
+    ],
+  },
+  {
     id: "tikrr-lead",
     role: "Technical Engineering Lead",
     company: "Tikrr LLC",
@@ -63,10 +87,9 @@ export const experience: ExperienceItem[] = [
     company: "Click Global Talent",
     logo: "/logos/clickglobaltalent.png",
     dates: "Jan 2026 – Present",
-    currentFocus: true,
     bullets: [
       "Lead technology covering infrastructure, support, software development, cloud, and deployments.",
-      "Designed and built Click Match — recruitment platform with AI resume scoring, interview automation, and contract drafts; live with active clients, talents, and applicants.",
+      "Designed and built Click Match — recruitment platform with AI resume scoring, interview automation, and contract drafts; live with 13 active clients, 13 active talents, 27 registered clients, and 102 applicants.",
       "Partner with leadership on scalable technology solutions and operational efficiency.",
     ],
   },
@@ -76,7 +99,6 @@ export const experience: ExperienceItem[] = [
     company: "Akruals",
     logo: "/logos/akruals.png",
     dates: "Jun 2024 – Present",
-    currentFocus: true,
     bullets: [
       "Own the Next.js front end and CRM module; contribute to ASP.NET Core 10 and MySQL backend engineering.",
       "Built authentication and subscription billing flows.",
@@ -132,16 +154,20 @@ export const experience: ExperienceItem[] = [
 
 export type SkillIcon =
   | "laravel"
+  | "php"
   | "nextdotjs"
   | "react"
   | "vuedotjs"
   | "nodedotjs"
+  | "dotnet"
+  | "trpc"
   | "postgresql"
   | "mysql"
   | "docker"
   | "googlecloud"
   | "firebase"
   | "github"
+  | "githubactions"
   | "linux"
   | "vercel"
   | "supabase"
@@ -149,7 +175,10 @@ export type SkillIcon =
   | "cursor"
   | "git"
   | "tailwindcss"
-  | "typescript";
+  | "typescript"
+  | "clerk"
+  | "turborepo"
+  | "drizzle";
 
 export type SkillItem = {
   name: string;
@@ -163,48 +192,69 @@ export type SkillGroup = {
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Languages & Frameworks",
+    title: "Frontend",
     items: [
-      { name: "Laravel", icon: "laravel" },
-      { name: "Next.js", icon: "nextdotjs" },
       { name: "React", icon: "react" },
-      { name: "Vue.js", icon: "vuedotjs" },
-      { name: "Node.js", icon: "nodedotjs" },
+      { name: "Next.js", icon: "nextdotjs" },
       { name: "TypeScript", icon: "typescript" },
       { name: "Tailwind CSS", icon: "tailwindcss" },
+      { name: "Vue.js", icon: "vuedotjs" },
     ],
   },
   {
-    title: "Cloud & DevOps",
+    title: "Backend",
     items: [
-      { name: "Google Cloud", icon: "googlecloud" },
-      { name: "Docker", icon: "docker" },
-      { name: "Firebase", icon: "firebase" },
-      { name: "Vercel", icon: "vercel" },
-      { name: "Linux", icon: "linux" },
-      { name: "GitHub", icon: "github" },
-      { name: "Git", icon: "git" },
+      { name: "Node.js", icon: "nodedotjs" },
+      { name: "Laravel", icon: "laravel" },
+      { name: "PHP", icon: "php" },
+      { name: "ASP.NET Core", icon: "dotnet" },
+      { name: "tRPC", icon: "trpc" },
+      { name: "Clerk", icon: "clerk" },
     ],
   },
   {
-    title: "Data & APIs",
+    title: "Data & infrastructure",
     items: [
       { name: "PostgreSQL", icon: "postgresql" },
       { name: "MySQL", icon: "mysql" },
       { name: "Supabase", icon: "supabase" },
+      { name: "Firebase", icon: "firebase" },
+      { name: "Drizzle", icon: "drizzle" },
+      { name: "Google Cloud", icon: "googlecloud" },
     ],
   },
   {
-    title: "AI-Assisted Development",
+    title: "DevOps",
     items: [
-      { name: "Cursor", icon: "cursor" },
+      { name: "Docker", icon: "docker" },
+      { name: "GitHub Actions", icon: "githubactions" },
+      { name: "Turborepo", icon: "turborepo" },
+      { name: "Vercel", icon: "vercel" },
+      { name: "Linux", icon: "linux" },
+      { name: "Git", icon: "git" },
+    ],
+  },
+  {
+    title: "AI & automation",
+    items: [
       { name: "OpenAI", icon: "openai" },
+      { name: "Cursor", icon: "cursor" },
     ],
   },
 ];
 
 /** Skills framed as capabilities gained through delivery */
 export const skillsFromWork: { title: string; items: string[]; from: string }[] = [
+  {
+    title: "Product ownership",
+    items: [
+      "Multi-workspace SaaS",
+      "Contractor OS domains",
+      "Public API design",
+      "Monorepo delivery",
+    ],
+    from: "Klockwork, Goose OS",
+  },
   {
     title: "SaaS & ERP architecture",
     items: [
@@ -239,21 +289,21 @@ export const skillsFromWork: { title: string; items: string[]; from: string }[] 
     title: "Full-stack delivery",
     items: [
       "Laravel & PostgreSQL",
-      "Next.js / React",
+      "Next.js / React / tRPC",
       "ASP.NET Core & MySQL",
-      "REST APIs & JWT auth",
+      "REST APIs & auth",
     ],
     from: "all major platforms",
   },
 ];
 
 export const expertiseTeasers = [
-  { id: "fullstack", title: "Full Stack Development", blurb: "Next.js, React, Laravel, APIs, multi-tenant SaaS" },
-  { id: "backend", title: "Backend & Databases", blurb: "Laravel, PostgreSQL, queues, domain-driven APIs" },
-  { id: "cloud", title: "Cloud & DevOps", blurb: "GCP, Docker, CI/CD, Vercel, production ops" },
-  { id: "saas", title: "SaaS & ERP Architecture", blurb: "Multi-tenancy, CRM, estimating, operations" },
-  { id: "ai", title: "AI & Agentic Systems", blurb: "OpenAI workflows, automation, business agents" },
-  { id: "security", title: "Security & Compliance", blurb: "Auth, RBAC, tenant isolation, secure ops" },
-  { id: "integrations", title: "Integrations", blurb: "Billing, OAuth, webhooks, CRM & comms APIs" },
-  { id: "production", title: "Production Engineering", blurb: "CI/CD, monitoring, real incident work" },
+  { id: "fullstack", title: "Full-stack product development", blurb: "End-to-end ownership from UX to APIs, data, and deploy" },
+  { id: "backend", title: "System architecture", blurb: "Multi-tenant SaaS, domain modeling, scalable APIs" },
+  { id: "cloud", title: "Cloud & DevOps", blurb: "GCP, Docker, CI/CD, production ops and troubleshooting" },
+  { id: "saas", title: "Business-oriented engineering", blurb: "Software shaped around real workflows, not features for their own sake" },
+  { id: "ai", title: "AI integration", blurb: "LLM APIs, automation, and AI-driven SaaS workflows" },
+  { id: "security", title: "Technical leadership", blurb: "Engineering direction, mentoring, and product-to-tech translation" },
+  { id: "integrations", title: "Adaptability", blurb: "Laravel, Next.js, ASP.NET, tRPC — stacks chosen for the problem" },
+  { id: "production", title: "Production engineering", blurb: "CI/CD, monitoring, and owning systems after launch" },
 ];

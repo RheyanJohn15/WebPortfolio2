@@ -135,6 +135,9 @@ export default function AboutContact() {
             <p className="mt-4 max-w-2xl text-sm leading-relaxed text-muted-foreground">
               {site.about[0]}
             </p>
+            <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground">
+              {site.about[1]}
+            </p>
             <div className="mt-8 border-l-2 border-primary pl-5">
               <p className="text-xs font-semibold tracking-wide text-primary">Education</p>
               <h3 className="mt-2 font-display text-lg font-bold">
@@ -155,8 +158,8 @@ export default function AboutContact() {
             <p className="section-kicker mb-4">Contact</p>
             <h2 className="display-title text-4xl md:text-5xl">Build with me</h2>
             <p className="mt-4 text-muted-foreground">
-              Open to engineering leadership, full-stack roles, and consulting on SaaS
-              and cloud systems.
+              Open to product engineering, technical leadership, full-stack roles, and
+              consulting on SaaS, DevOps, and AI-powered systems.
             </p>
           </div>
 

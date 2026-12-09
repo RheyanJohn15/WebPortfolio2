@@ -11,7 +11,7 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 
-const VISIBLE_COUNT = 3;
+const VISIBLE_COUNT = 5;
 
 function ExperienceEntry({ item, index }: { item: ExperienceItem; index: number }) {
   return (
@@ -75,7 +75,7 @@ export default function Experience() {
         <SectionHeading
           eyebrow="01 — Career"
           title="Experience"
-          description="2+ years shipping production systems — from intern to Technical Engineering Lead and VP of Global Technology."
+          description="2+ years shipping production systems — product-building at Klockwork and Goose OS, plus leadership at Tikrr and Click Global Talent."
         />
 
         <ol className="relative ml-3 border-l border-border md:ml-4">

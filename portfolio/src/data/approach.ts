@@ -14,8 +14,12 @@ export const ownershipPipeline = [
   "Continuous Improvement",
 ];
 
-/** Slim principles for Home HowIWork */
-export const howIWorkPrinciples: { title: string; body: string }[] = [
+export type TitleBodyItem = {
+  title: string;
+  body: string;
+};
+
+export const howIWorkPrinciples: TitleBodyItem[] = [
   {
     title: "Own the whole system",
     body: "I think past the ticket — APIs, data, deploy, failure modes, and who maintains it next.",
@@ -31,6 +35,64 @@ export const howIWorkPrinciples: { title: string; body: string }[] = [
   {
     title: "Keep learning through delivery",
     body: "New stacks, AI workflows, and cloud constraints are part of shipping — not separate from it.",
+  },
+];
+
+export const engineeringStrengths: TitleBodyItem[] = [
+  {
+    title: "End-to-end product development",
+    body: "Capable across the full lifecycle — planning, architecture, implementation, deployment, and maintenance.",
+  },
+  {
+    title: "System architecture & problem solving",
+    body: "Designs how components interact, builds for scale, and troubleshoots complex technical problems.",
+  },
+  {
+    title: "Business-oriented engineering",
+    body: "Builds software that solves real business problems rather than shipping features without purpose.",
+  },
+  {
+    title: "Technical adaptability",
+    body: "Comfortable across stacks, learning unfamiliar frameworks, and adapting approaches to the project.",
+  },
+  {
+    title: "Technical leadership",
+    body: "Owns engineering decisions, guides technical direction, and turns product requirements into implementations.",
+  },
+];
+
+export const characteristics: TitleBodyItem[] = [
+  {
+    title: "Analytical",
+    body: "Breaks complex problems into smaller, understandable components.",
+  },
+  {
+    title: "Curious",
+    body: "Interested in understanding how technologies work beneath the surface.",
+  },
+  {
+    title: "Self-driven",
+    body: "Comfortable learning independently and exploring unfamiliar technologies.",
+  },
+  {
+    title: "Resourceful",
+    body: "Finds alternative approaches when facing technical limitations.",
+  },
+  {
+    title: "Detail-oriented",
+    body: "Investigates root causes instead of applying surface-level fixes.",
+  },
+  {
+    title: "Adaptable",
+    body: "Works across different stacks, environments, and project requirements.",
+  },
+  {
+    title: "Ownership-driven",
+    body: "Takes responsibility for projects beyond simply completing assigned tasks.",
+  },
+  {
+    title: "Innovation-oriented",
+    body: "Interested in experimenting with AI, automation, and emerging technologies.",
   },
 ];
 

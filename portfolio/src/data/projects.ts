@@ -15,6 +15,46 @@ export type WorkItem = {
 
 export const workItems: WorkItem[] = [
   {
+    id: "klockwork",
+    title: "Klockwork",
+    description:
+      "Philippine-first time tracking and invoicing — Solo and organization workspaces that move work from timer to paid invoice.",
+    outcome:
+      "Actively building multi-workspace SaaS (Solo + Studio/Agency) with public API for time, placements, invoices, and payouts.",
+    skillsGained: [
+      "Multi-workspace SaaS",
+      "Time-to-invoice flows",
+      "Public API design",
+      "Monorepo delivery",
+    ],
+    href: "/work/klockwork",
+    externalUrl: "https://app.klockwork.org/",
+    logo: "/logos/klockwork.png",
+    tech: ["Next.js", "TypeScript", "Clerk", "Supabase", "Turborepo"],
+    featured: true,
+    category: "major",
+  },
+  {
+    id: "goose-os",
+    title: "Goose OS",
+    description:
+      "Contractor operating system (Nest) — day ops, pipeline, numbers, team, and meeting rhythm in one product.",
+    outcome:
+      "Actively building a multi-module contractor OS on React + tRPC with Google Cloud services.",
+    skillsGained: [
+      "Domain modeling",
+      "Multi-module product design",
+      "tRPC APIs",
+      "GCP operations",
+    ],
+    href: "/work/goose-os",
+    externalUrl: "https://app.thegooseos.com/nest",
+    logo: "/logos/goose-os.png",
+    tech: ["React", "tRPC", "Drizzle", "Google Cloud", "Vite"],
+    featured: true,
+    category: "major",
+  },
+  {
     id: "tikrr",
     title: "Tikrr ERP",
     description:
@@ -40,7 +80,7 @@ export const workItems: WorkItem[] = [
     description:
       "Recruitment and talent platform with portals for job seekers, clients, recruiters, and admins — plus AI scoring of applicants against job posts.",
     outcome:
-      "Live recruitment platform with AI resume scoring, automated interview invitations, and contract drafts supporting active clients and applicants.",
+      "Live recruitment platform with AI resume scoring, automated interview invitations, and contract drafts — 13 active clients, 13 active talents, 27 registered clients, and 102 applicants.",
     skillsGained: [
       "Recruitment domain modeling",
       "AI scoring pipelines",

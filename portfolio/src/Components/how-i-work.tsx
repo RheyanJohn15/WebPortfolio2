@@ -1,6 +1,47 @@
-"use client";
+import type { ReactNode } from "react";
+import {
+  characteristics,
+  engineeringStrengths,
+  howIWorkPrinciples,
+} from "@/data/approach";
+import { site } from "@/data/site";
+import { cn } from "@/lib/utils";
 
-import { howIWorkPrinciples } from "@/data/approach";
+type SubsectionProps = {
+  kicker: string;
+  title: string;
+  children: ReactNode;
+  className?: string;
+  titleClassName?: string;
+};
+
+function Subsection({
+  kicker,
+  title,
+  children,
+  className,
+  titleClassName,
+}: SubsectionProps) {
+  return (
+    <div
+      className={cn(
+        "mt-14 border-t border-border pt-14 md:mt-16 md:pt-16",
+        className,
+      )}
+    >
+      <p className="section-kicker mb-4">{kicker}</p>
+      <h3
+        className={cn(
+          "display-title mb-8 text-3xl md:text-4xl",
+          titleClassName,
+        )}
+      >
+        {title}
+      </h3>
+      {children}
+    </div>
+  );
+}
 
 export default function HowIWork() {
   return (
@@ -38,6 +79,54 @@ export default function HowIWork() {
             </li>
           ))}
         </ol>
+
+        <Subsection
+          kicker="Engineering strengths"
+          title="How I show up on hard problems"
+          className="mt-16 md:mt-20"
+        >
+          <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {engineeringStrengths.map((item) => (
+              <li key={item.title}>
+                <h4 className="font-display text-lg font-bold tracking-tight">
+                  {item.title}
+                </h4>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                  {item.body}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </Subsection>
+
+        <Subsection kicker="Working style" title="Characteristics">
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {characteristics.map((item) => (
+              <li
+                key={item.title}
+                className="border border-border bg-card/30 p-5"
+              >
+                <h4 className="font-display text-base font-bold tracking-tight text-primary">
+                  {item.title}
+                </h4>
+                <p className="mt-2 text-xs leading-relaxed text-muted-foreground md:text-sm">
+                  {item.body}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </Subsection>
+
+        <Subsection
+          kicker="Beyond coding"
+          title="Always leveling up"
+          className="max-w-2xl"
+          titleClassName="mb-4"
+        >
+          <p className="text-sm leading-relaxed text-muted-foreground md:text-[15px]">
+            {site.levelingUp}
+          </p>
+        </Subsection>
       </div>
     </section>
   );

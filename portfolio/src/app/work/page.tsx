@@ -10,7 +10,7 @@ import { workItems } from "@/data/projects";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "Selected work — Tikrr ERP, Click Match, Akruals, Unioil raffle, and production client systems.",
+    "Selected work — Klockwork, Goose OS, Tikrr ERP, Click Match, Akruals, Unioil raffle, and production client systems.",
 };
 
 export default function WorkPage() {
@@ -23,7 +23,7 @@ export default function WorkPage() {
         <PageHeader
           eyebrow="Work"
           title="Selected systems"
-          description="Major platforms with deep case studies, plus supporting production systems across SaaS, recruitment, retail, and internal tools."
+          description="Major platforms with case studies — including products still in active development — plus supporting systems across SaaS, recruitment, retail, and internal tools."
         />
 
         <section className="mb-20">
